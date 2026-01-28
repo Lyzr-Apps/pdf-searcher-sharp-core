@@ -1,0 +1,59 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697a05e8a5d355f8aa48ba3b",
+  "agent_purpose": "research",
+  "description": "Searches PDF documents and returns answers with source citations, document references, confidence scores, and related documents",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "related_documents": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "documents_searched": "number"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "There is no information available regarding artificial intelligence in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_documents": [],
+      "summary": "A search was conducted, but there are no key findings or content about artificial intelligence present in the uploaded documents."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T15:23:41Z",
+      "documents_searched": 0
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-28T12:50:45.395081",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "There is no information available regarding artificial intelligence in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_documents": [],
+      "summary": "A search was conducted, but there are no key findings or content about artificial intelligence present in the uploaded documents."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T15:23:41Z",
+      "documents_searched": 0
+    }
+  },
+  "test_passed": true
+}

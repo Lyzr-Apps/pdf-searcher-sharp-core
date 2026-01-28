@@ -1,0 +1,22 @@
+{
+  "workflow_complete": true,
+  "agents_created": true,
+  "agent_ids": {
+    "knowledge_search_agent": "697a05e8a5d355f8aa48ba3b"
+  },
+  "knowledge_bases": {
+    "pdf_documents_knowledge_base": {
+      "rag_id": "697a05d8115a3970d1743659",
+      "rag_name": "pdfdocumentsknowledgebasebbh2",
+      "connected_to_agent": "697a05e8a5d355f8aa48ba3b"
+    }
+  },
+  "all_agent_ids": [
+    "697a05e8a5d355f8aa48ba3b"
+  ],
+  "response_schemas_saved": [
+    "knowledge_search_agent_response.json"
+  ],
+  "workflow_type": "single_agent_with_kb",
+  "ready_for_testing": true
+}

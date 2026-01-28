@@ -1,0 +1,91 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input",
+        "position": {
+          "x": 100,
+          "y": 200
+        }
+      },
+      {
+        "id": "knowledge_search_agent",
+        "type": "Agent",
+        "label": "Knowledge Search Agent",
+        "nodeCategory": "agent",
+        "position": {
+          "x": 400,
+          "y": 200
+        },
+        "data": {
+          "agent_id": "697a05e8a5d355f8aa48ba3b",
+          "agent_name": "Knowledge Search Agent",
+          "agent_type": "Single",
+          "has_knowledge_base": true,
+          "rag_id": "697a05d8115a3970d1743659",
+          "rag_name": "pdfdocumentsknowledgebasebbh2"
+        }
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Search Results",
+        "nodeCategory": "end",
+        "position": {
+          "x": 700,
+          "y": 200
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "knowledge_search_agent"
+      },
+      {
+        "source": "knowledge_search_agent",
+        "target": "response_output"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "697a05e8a5d355f8aa48ba3b",
+      "name": "Knowledge Search Agent",
+      "description": "Searches user's uploaded PDF documents using RAG to answer natural language queries accurately, provides well-structured responses with source citations and relevant document references",
+      "agent_type": "Single",
+      "agent_role": "PDF Document Search and Analysis Expert",
+      "agent_goal": "Search and retrieve relevant information from uploaded PDF documents to answer user queries with accurate citations and document references",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "trigger": "Search button or Enter key on Chat Interface",
+      "has_knowledge_base": true,
+      "rag_id": "697a05d8115a3970d1743659",
+      "rag_name": "pdfdocumentsknowledgebasebbh2",
+      "kb_name": "PDF Documents Knowledge Base",
+      "tool_configs": [],
+      "response_schema_file": "response_schemas/knowledge_search_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "697a05d8115a3970d1743659",
+      "rag_name": "pdfdocumentsknowledgebasebbh2",
+      "name": "PDF Documents Knowledge Base",
+      "description": "Knowledge base for storing and retrieving user's uploaded PDF documents to answer natural language queries with source citations",
+      "connected_agents": ["697a05e8a5d355f8aa48ba3b"]
+    }
+  ],
+  "metadata": {
+    "workflow_type": "single_agent",
+    "total_agents": 1,
+    "total_knowledge_bases": 1,
+    "created_at": "2026-01-28T00:00:00Z",
+    "pattern": "Input → Knowledge Search Agent (with KB) → Output"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "697a05e8a5d355f8aa48ba3b",
+  "test_message": "What are the key findings about artificial intelligence in the uploaded documents?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-28T12:50:45.394602",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "There is no information available regarding artificial intelligence in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_documents": [],
+      "summary": "A search was conducted, but there are no key findings or content about artificial intelligence present in the uploaded documents."
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-13T15:23:41Z",
+      "documents_searched": 0
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"There is no information available regarding artificial intelligence in the uploaded documents.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"related_documents\": [],\n    \"summary\": \"A search was conducted, but there are no key findings or content about artificial intelligence present in the uploaded documents.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-13T15:23:41Z\",\n    \"documents_searched\": 0\n  }\n}"
+}
